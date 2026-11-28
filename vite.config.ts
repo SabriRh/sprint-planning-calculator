@@ -8,5 +8,5 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [react()],
-  base: '/sprint-capacity-calculator/'
+  base: '/sprint-planning-calculator/'
 })
